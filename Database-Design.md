@@ -1,0 +1,1 @@
+https://app.quickdatabasediagrams.com/#/schema/a78-yIZAHkGAljIy7sqPbw
